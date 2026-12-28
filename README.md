@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0268-missing-number) |
 ## Sorting
 |  |
@@ -62,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0075-sort-colors) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
