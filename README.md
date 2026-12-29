@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0268-missing-number) |
+| [3894-traffic-signal-color](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -68,4 +69,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/0048-rotate-image) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
